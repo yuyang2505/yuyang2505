@@ -2,7 +2,7 @@
 
 - 🎓 I’m a graduate with a degree in Computer Science (Big Data) from the University of Wollongong.
 - 💼 Currently working as a Software Engineer.
-- 🖥️ Main technologies I work with: Next.js and Supabase.
+- 🖥️ Main technologies I work with: Next.js, Supabase and Python.
 - 🤝 Connect with me on LinkedIn!
 
 <div align="left">
