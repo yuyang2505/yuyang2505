@@ -16,7 +16,7 @@
 ### Languages and Tools
 
 <div>
-  <img src="https://skillicons.dev/icons?i=nextjs,supabase,java,spring,python,django,flask,react,tailwind,javascript,typescript,flutter,git"/>
+  <img src="https://skillicons.dev/icons?i=nextjs,supabase,python,django,fastapi,react,tailwind,javascript,typescript,flutter,git"/>
 </div>
 
 ---
